@@ -29,5 +29,24 @@ build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
-### VS Code ###
+
+# Arquivos compilados e dependências
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDEs
+.idea/
+*.iml
 .vscode/
+
+# Logs e Dados Locais
+*.log
+data/
+barbeariadb.mv.db
+barbeariadb.trace.db
+
+# Senhas Locais
+application-secret.properties
+application-dev.yml

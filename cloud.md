@@ -19,3 +19,10 @@ API para gestão de horários de cortes de cabelo, evitando conflitos de agenda 
 1. Um agendamento não pode ser criado em horário passado.
 2. Não pode haver dois agendamentos no mesmo horário (conflito).
 3. O intervalo mínimo entre cortes é de 30 minutos.
+4. O sistema deve permitir o cadastro de Clientes contendo Nome, Email, Telefone e Senha.
+5. Não é permitido cadastrar dois clientes com o mesmo email.
+6. Todo Agendamento deve estar vinculado a um Cliente cadastrado.
+7. O sistema possui a entidade Barbeiro contendo Nome e ID.
+8. Todo Agendamento deve estar vinculado obrigatoriamente a um Cliente e a um Barbeiro.
+9. O sistema deve permitir a listagem de todos os barbeiros disponíveis para o cliente escolher.
+10. O sistema deve permitir a listagem de todos os agendamentos para a visualização no calendário.
